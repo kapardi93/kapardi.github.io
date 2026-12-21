@@ -94,10 +94,10 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=YOUR_SCHOL
 
 ## Technical Skills
 
-**Neuroscience and simulation:** NEURON, OpenSim, OpenSim-RL, NEUROiD, neuro-musculoskeletal modelling, human EEG study design and acquisition (Emotiv wearable, RMS wired)
-**Machine learning:** PyTorch, Stable-Baselines3, Hugging Face, TensorFlow, scikit-learn; deep reinforcement learning, sequence and state-space models, contrastive and multimodal learning, calibration, quantization, LoRA
-**Signal processing:** EEG, PPG, IMU, time–frequency analysis, real-time pipelines
-**Engineering:** Python, FastAPI, Docker, CI/CD, AWS, Azure, GCP, CUDA
+**Neuroscience and simulation:** NEURON, OpenSim, OpenSim-RL, NEUROiD, neuro-musculoskeletal modelling, human EEG study design and acquisition (Emotiv wearable, RMS wired). 
+**Machine learning:** PyTorch, Stable-Baselines3, Hugging Face, TensorFlow, scikit-learn; deep reinforcement learning, sequence and state-space models, contrastive and multimodal learning, calibration, quantization, LoRA. 
+**Signal processing:** EEG, PPG, IMU, time–frequency analysis, real-time pipelines. 
+**Engineering:** Python, FastAPI, Docker, CI/CD, AWS, Azure, GCP, CUDA. 
 
 ---
 
