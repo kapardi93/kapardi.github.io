@@ -92,16 +92,6 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=YOUR_SCHOL
 
 ---
 
-## Education
-
-| Degree | Institution | Years |
-|---|---|---|
-| **PhD**, Biomedical Engineering (Computational Neuroscience) | Indian Institute of Technology Hyderabad · advisors: Dr. Mohan Raghavan, Dr. Kousik Sarathy Sridharan | 2017 – 2026 |
-| **M.E.**, Medical Electronics | Sri Sivasubramaniya Nadar (SSN) College of Engineering, Chennai · thesis advisor: Dr. A. Kavitha | 2015 – 2017 |
-| **B.E.**, Electrical and Electronics Engineering | Easwari Engineering College, Chennai | 2011 – 2015 |
-
----
-
 ## Technical Skills
 
 **Neuroscience and simulation:** NEURON, OpenSim, OpenSim-RL, NEUROiD, neuro-musculoskeletal modelling, human EEG study design and acquisition (Emotiv wearable, RMS wired)
